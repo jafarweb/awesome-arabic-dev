@@ -147,10 +147,10 @@ Contributors from anywhere in the world are welcome. The one condition: every li
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the row format and full guidelines. / شوف [دليل المساهمة](CONTRIBUTING.md) لتنسيق السطر والقواعد.
 
+### Entry quality criteria
+
+Every entry must be live and reachable, actively maintained, directly relevant to Arabic-speaking developers or Arabic-first software, and useful enough to recommend over alternatives. Dead, abandoned, paywalled-only, purely promotional, or tangential resources are removed or rejected. See [CONTRIBUTING.md](CONTRIBUTING.md#entry-quality-criteria) for the full bar.
+
 ## License
 
 [MIT](LICENSE) — the list itself; each resource keeps its own license.
-
-## Entry quality criteria
-
-Every entry must be live and reachable, actively maintained, directly relevant to Arabic-speaking developers or Arabic-first software, and useful enough to recommend over alternatives. Dead, abandoned, paywalled-only, purely promotional, or tangential resources are removed or rejected. See [CONTRIBUTING.md](CONTRIBUTING.md#entry-quality-criteria) for the full bar.
